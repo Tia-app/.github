@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Tia-app/.github/main/profile/assets/tia-hero.svg" width="100%" alt="Tia-app — Build beyond the obvious">
+<img src="https://raw.githubusercontent.com/Tia-app/.github/main/profile/assets/tia-hero.svg?v=2" width="100%" alt="Tia-app — Build beyond the obvious">
 
 # T I A - A P P
 
