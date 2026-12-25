@@ -1,27 +1,20 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Tia-app/.github/main/profile/assets/tia-hero.svg?v=2" width="100%" alt="Tia-app — Build beyond the obvious">
+<img src="https://raw.githubusercontent.com/Tia-app/.github/main/profile/assets/tia-hero.svg?v=3" width="100%" alt="Tia-app — Software projects by Taha">
 
 # T I A - A P P
 
-### Build beyond the obvious.
+### Software projects by Taha
 
-**یک اکوسیستم مستقل برای ساخت نرم‌افزار، ابزارهای یادگیری و تجربه‌های دیجیتال.**
+**Taha · Software Developer**
 
-[Explore the organization](https://github.com/Tia-app?tab=repositories) · [Visit TIA](https://tia-app.github.io/) · [Open Tia Lab](https://tia-app.github.io/tia-lab.io/)
-
-<br>
-
-<img src="https://img.shields.io/badge/FOCUS-SOFTWARE%20%26%20EXPERIMENTS-8B70FF?style=for-the-badge&labelColor=11101D" alt="Focus: Software and experiments">
-<img src="https://img.shields.io/badge/BUILT-WITH%20CURIOSITY-C8B4FF?style=for-the-badge&labelColor=11101D" alt="Built with curiosity">
+[GitHub Repositories](https://github.com/orgs/Tia-app/repositories) · [TIA Messenger](https://tia-app.github.io/) · [Tia Lab](https://tia-app.github.io/tia-lab.io/)
 
 </div>
 
 ---
 
-## The ecosystem
-
-Tia-app is a home for independent projects that turn ideas into useful, accessible digital experiences. Each project has its own purpose, identity and repository.
+## Projects
 
 <table>
   <tr>
@@ -29,15 +22,13 @@ Tia-app is a home for independent projects that turn ideas into useful, accessib
 
 ### 01 / TIA Messenger
 
-**More Than a Chat**
+A Persian messaging app with an integrated AI assistant. Available for Android, Windows and the web.
 
-A Persian messaging app with an integrated AI assistant. TIA brings conversations and helpful tools together across Android, Windows and the web.
-
-**Explore**
-- [Official website](https://tia-app.github.io/)
+**Links**
+- [Website](https://tia-app.github.io/)
 - [Web app](https://tia-app.github.io/app/)
-- [Android on Myket](https://myket.ir/app/com.example.tia)
-- [Website repository](https://github.com/Tia-app/Tia-app.github.io)
+- [Android · Myket](https://myket.ir/app/com.example.tia)
+- [Repository](https://github.com/Tia-app/Tia-app.github.io)
 
 <img src="https://img.shields.io/github/stars/Tia-app/Tia-app.github.io?style=flat&color=8B70FF&label=stars" alt="TIA website repository stars">
 
@@ -46,13 +37,11 @@ A Persian messaging app with an integrated AI assistant. TIA brings conversation
 
 ### 02 / Tia Lab
 
-**Explore. Understand. Experiment.**
+An interactive science and technology website in Persian. It currently contains **10 laboratories and 204 topic sections**, with educational tools, models and simulations.
 
-A Persian interactive science and technology platform. Its current catalog includes **10 laboratories and 204 topic sections**, with interactive tools, models and simulations.
-
-**Explore**
-- [Open the live laboratory](https://tia-app.github.io/tia-lab.io/)
-- [Browse the source code](https://github.com/Tia-app/tia-lab.io)
+**Links**
+- [Open Tia Lab](https://tia-app.github.io/tia-lab.io/)
+- [Source code](https://github.com/Tia-app/tia-lab.io)
 
 <img src="https://img.shields.io/github/stars/Tia-app/tia-lab.io?style=flat&color=8B70FF&label=stars" alt="Tia Lab repository stars">
 
@@ -61,13 +50,11 @@ A Persian interactive science and technology platform. Its current catalog inclu
 
 ### 03 / Tia Number Lab
 
-**A closer look at numbers**
+An interactive prime-number tool based on the Sieve of Eratosthenes. Calculate primes and browse the results.
 
-An interactive number laboratory centered on prime numbers and the Sieve of Eratosthenes. Explore calculations and browse prime-number results in paginated lists.
-
-**Explore**
-- [Browse the repository](https://github.com/Tia-app/Tia-Number-Lab.io)
-- [View the source](https://github.com/Tia-app/Tia-Number-Lab.io/blob/main/index.html)
+**Links**
+- [Repository](https://github.com/Tia-app/Tia-Number-Lab.io)
+- [Source code](https://github.com/Tia-app/Tia-Number-Lab.io/blob/main/index.html)
 
 <img src="https://img.shields.io/github/stars/Tia-app/Tia-Number-Lab.io?style=flat&color=8B70FF&label=stars" alt="Tia Number Lab repository stars">
 
@@ -77,41 +64,17 @@ An interactive number laboratory centered on prime numbers and the Sieve of Erat
 
 ---
 
-## How we build
+## About
 
-<div align="center">
+I'm **Taha**, a software developer. I work on applications, AI projects and interactive tools.
 
-| PRINCIPLE | WHAT IT MEANS |
-|:--|:--|
-| **Purpose first** | Every feature should solve a real problem. |
-| **Clarity over noise** | Interfaces should feel simple, focused and understandable. |
-| **Experiment boldly** | Test ideas, learn from results and keep improving. |
-| **Respect the details** | Performance, accessibility and reliability matter. |
-
-</div>
-
-We value useful software over empty complexity. The goal is not to add more for the sake of adding more; it is to make each experience thoughtful, dependable and worth returning to.
-
-## Explore the code
-
-<div align="center">
-
-[![Organization repositories](https://img.shields.io/badge/ALL%20PROJECTS-Explore%20repositories-8B70FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/orgs/Tia-app/repositories)
-[![Tia Lab](https://img.shields.io/badge/LEARN-Tia%20Lab-C8B4FF?style=for-the-badge)](https://tia-app.github.io/tia-lab.io/)
-[![TIA](https://img.shields.io/badge/CONNECT-TIA-8B70FF?style=for-the-badge)](https://tia-app.github.io/)
-
-</div>
-
-Ideas, issue reports and thoughtful contributions are welcome. Before proposing a large change, open an issue so we can discuss the direction.
+- GitHub: [@taha201324](https://github.com/taha201324)
+- Organization: [Tia-app](https://github.com/Tia-app)
 
 ---
 
 <div align="center">
 
-**Tia-app**
-
-*Designed with intention. Built one step at a time.*
-
-<sub>Independent projects · Open development · Continuous learning</sub>
+**Tia-app · Created by Taha**
 
 </div>
