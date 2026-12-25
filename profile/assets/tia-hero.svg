@@ -1,89 +1,214 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="440" viewBox="0 0 1440 440" role="img" aria-labelledby="title desc">
-  <title id="title">Tia-app — Build beyond the obvious</title>
-  <desc id="desc">A deep-space purple visual identity with a luminous orbital core, connected project nodes and a technical grid.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="560" viewBox="0 0 1600 560" role="img" aria-labelledby="title desc">
+  <title id="title">Tia-app | Build beyond the obvious</title>
+  <desc id="desc">An animated deep-space scene with a luminous three-dimensional violet glass core, layered orbital rings, floating particles and a perspective grid.</desc>
+
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#090914"/>
-      <stop offset=".52" stop-color="#11102a"/>
+    <linearGradient id="space" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070711"/>
+      <stop offset=".42" stop-color="#11102b"/>
+      <stop offset=".72" stop-color="#171033"/>
       <stop offset="1" stop-color="#080812"/>
     </linearGradient>
-    <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#d7c8ff"/>
-      <stop offset=".38" stop-color="#9c7bff"/>
-      <stop offset="1" stop-color="#6542ef"/>
-    </linearGradient>
-    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#8d70ff" stop-opacity="0"/>
-      <stop offset=".5" stop-color="#b39cff" stop-opacity=".85"/>
-      <stop offset="1" stop-color="#8d70ff" stop-opacity="0"/>
-    </linearGradient>
-    <radialGradient id="glow">
-      <stop offset="0" stop-color="#9b7aff" stop-opacity=".42"/>
-      <stop offset=".48" stop-color="#6946e8" stop-opacity=".16"/>
-      <stop offset="1" stop-color="#6946e8" stop-opacity="0"/>
+    <radialGradient id="nebula" cx="70%" cy="47%" r="62%">
+      <stop offset="0" stop-color="#7652ef" stop-opacity=".34"/>
+      <stop offset=".34" stop-color="#4c35aa" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#090914" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
-      <path d="M42 0H0V42" fill="none" stroke="#a58dff" stroke-opacity=".075" stroke-width="1"/>
-      <circle cx="0" cy="0" r="1.3" fill="#c6b6ff" fill-opacity=".2"/>
+    <radialGradient id="core" cx="34%" cy="24%" r="78%">
+      <stop offset="0" stop-color="#f0eaff"/>
+      <stop offset=".12" stop-color="#c5aaff"/>
+      <stop offset=".34" stop-color="#8f6aff"/>
+      <stop offset=".66" stop-color="#5736d4"/>
+      <stop offset=".88" stop-color="#25175d"/>
+      <stop offset="1" stop-color="#100d2b"/>
+    </radialGradient>
+    <radialGradient id="coreShade" cx="50%" cy="50%" r="50%">
+      <stop offset=".48" stop-color="#080714" stop-opacity="0"/>
+      <stop offset=".78" stop-color="#090718" stop-opacity=".05"/>
+      <stop offset="1" stop-color="#03030a" stop-opacity=".82"/>
+    </radialGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".68"/>
+      <stop offset=".22" stop-color="#d9caff" stop-opacity=".26"/>
+      <stop offset=".55" stop-color="#a98aff" stop-opacity=".06"/>
+      <stop offset="1" stop-color="#6b4ae4" stop-opacity=".28"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7658ef" stop-opacity="0"/>
+      <stop offset=".2" stop-color="#a78bff" stop-opacity=".42"/>
+      <stop offset=".48" stop-color="#f1eaff" stop-opacity=".96"/>
+      <stop offset=".72" stop-color="#8d6aff" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#7658ef" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c8f7ff"/>
+      <stop offset="1" stop-color="#7c9cff"/>
+    </linearGradient>
+    <linearGradient id="floorLine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#aa91ff" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#aa91ff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="microGrid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#bba9ff" stroke-opacity=".065" stroke-width="1"/>
+      <circle cx="0" cy="0" r="1.1" fill="#cdbfff" fill-opacity=".2"/>
     </pattern>
-    <filter id="softGlow" x="-100%" y="-100%" width="300%" height="300%">
-      <feGaussianBlur stdDeviation="7" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    <filter id="blur28" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="28"/>
     </filter>
-    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="18"/>
+    <filter id="blur10" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="10"/>
     </filter>
+    <filter id="glow" x="-120%" y="-120%" width="340%" height="340%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="sphereClip"><circle cx="1110" cy="270" r="112"/></clipPath>
   </defs>
 
-  <rect width="1440" height="440" rx="26" fill="url(#bg)"/>
-  <rect width="1440" height="440" rx="26" fill="url(#grid)"/>
-  <ellipse cx="1110" cy="218" rx="390" ry="310" fill="url(#glow)"/>
-  <path d="M0 350C260 280 410 430 680 350S1120 260 1440 340" fill="none" stroke="url(#line)" stroke-width="1"/>
-  <path d="M0 370C260 300 410 450 680 370S1120 280 1440 360" fill="none" stroke="#9e86ff" stroke-opacity=".11"/>
-  <g fill="#e7e0ff">
-    <circle cx="101" cy="78" r="1.6" opacity=".8"/><circle cx="200" cy="320" r="1.2" opacity=".55"/>
-    <circle cx="470" cy="76" r="1.3" opacity=".65"/><circle cx="742" cy="105" r="1.1" opacity=".55"/>
-    <circle cx="1320" cy="83" r="1.5" opacity=".8"/><circle cx="1380" cy="300" r="1.1" opacity=".6"/>
-    <circle cx="910" cy="365" r="1.4" opacity=".7"/><circle cx="118" cy="250" r="1.1" opacity=".55"/>
+  <!-- Deep-space canvas -->
+  <rect width="1600" height="560" rx="28" fill="url(#space)"/>
+  <rect width="1600" height="560" rx="28" fill="url(#microGrid)"/>
+  <rect width="1600" height="560" rx="28" fill="url(#nebula)"/>
+
+  <!-- Distant volumetric haze -->
+  <ellipse cx="1125" cy="270" rx="410" ry="265" fill="#6946e8" opacity=".15" filter="url(#blur28)">
+    <animate attributeName="opacity" values=".10;.19;.10" dur="9s" repeatCount="indefinite"/>
+  </ellipse>
+  <ellipse cx="1290" cy="130" rx="210" ry="135" fill="#3c74d9" opacity=".08" filter="url(#blur28)"/>
+
+  <!-- Perspective floor, fading into the horizon -->
+  <g fill="none" stroke="url(#floorLine)" stroke-width="1">
+    <path d="M730 320L520 560M810 320L700 560M890 320L860 560M970 320L1020 560M1050 320L1180 560M1130 320L1340 560M1210 320L1500 560M1290 320L1600 525"/>
+    <path d="M610 350H1540M565 385H1575M520 425H1600M470 470H1600M410 520H1600"/>
+  </g>
+  <path d="M600 320H1570" stroke="#bba5ff" stroke-opacity=".2" stroke-width="1"/>
+
+  <!-- Distant stars -->
+  <g fill="#e9e2ff">
+    <circle cx="90" cy="78" r="1.5" opacity=".8"/>
+    <circle cx="238" cy="366" r="1.2" opacity=".55"/>
+    <circle cx="462" cy="88" r="1.7" opacity=".75"/>
+    <circle cx="680" cy="172" r="1.1" opacity=".58"/>
+    <circle cx="820" cy="66" r="1.3" opacity=".7"/>
+    <circle cx="1395" cy="73" r="1.8" opacity=".72"/>
+    <circle cx="1500" cy="240" r="1.2" opacity=".55"/>
+    <circle cx="1450" cy="420" r="1.5" opacity=".72"/>
+    <circle cx="950" cy="490" r="1.2" opacity=".5"/>
+    <circle cx="340" cy="478" r="1" opacity=".55"/>
+    <circle cx="126" cy="234" r="1" opacity=".45"/>
+  </g>
+  <g fill="#c8b7ff" filter="url(#glow)">
+    <circle cx="90" cy="78" r="1.5"><animate attributeName="opacity" values=".3;1;.3" dur="4.4s" repeatCount="indefinite"/></circle>
+    <circle cx="462" cy="88" r="1.5"><animate attributeName="opacity" values="1;.25;1" dur="5.8s" repeatCount="indefinite"/></circle>
+    <circle cx="1395" cy="73" r="1.6"><animate attributeName="opacity" values=".35;1;.35" dur="3.8s" repeatCount="indefinite"/></circle>
   </g>
 
-  <g transform="translate(104 92)">
-    <rect x="0" y="0" width="244" height="34" rx="17" fill="#17152d" stroke="#8065ed" stroke-opacity=".48"/>
-    <circle cx="18" cy="17" r="4" fill="#a88fff" filter="url(#softGlow)"/>
-    <text x="34" y="21.5" fill="#cfc4ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="2.2">TIA-APP  /  DIGITAL ECOSYSTEM</text>
+  <!-- Brand copy -->
+  <g transform="translate(112 106)">
+    <rect x="0" y="0" width="294" height="38" rx="19" fill="#17152d" fill-opacity=".86" stroke="#9e83ff" stroke-opacity=".45"/>
+    <circle cx="21" cy="19" r="4" fill="#bba5ff" filter="url(#glow)"/>
+    <text x="38" y="23.5" fill="#d9d0ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="2.4">TIA-APP  /  DIGITAL ECOSYSTEM</text>
+  </g>
+  <text x="105" y="267" fill="#fbfaff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="126" font-weight="850" letter-spacing="-8">TIA<tspan fill="#a58aff">.</tspan></text>
+  <path d="M114 294H218" stroke="url(#ring)" stroke-width="4" stroke-linecap="round"/>
+  <text x="112" y="344" fill="#f0ebff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="27" font-weight="650" letter-spacing=".15">Build beyond the obvious.</text>
+  <text x="113" y="382" fill="#b4a9d8" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="18">از ایده تا تجربه‌های دیجیتال</text>
+  <g transform="translate(112 442)">
+    <path d="M0 0H36" stroke="#8c70f5" stroke-width="2"/>
+    <text x="48" y="4" fill="#81799f" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="650" letter-spacing="2.7">SOFTWARE  ·  LEARNING  ·  EXPERIMENTATION</text>
   </g>
 
-  <text x="100" y="225" fill="#fbfaff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="104" font-weight="800" letter-spacing="-5">TIA<tspan fill="url(#violet)">.</tspan></text>
-  <rect x="104" y="248" width="74" height="4" rx="2" fill="url(#violet)"/>
-  <text x="104" y="292" fill="#e7e1ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="25" font-weight="600" letter-spacing=".2">Build beyond the obvious.</text>
-  <text x="104" y="329" fill="#a99fc9" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="17">از ایده تا تجربه‌های دیجیتال</text>
-  <text x="104" y="385" fill="#716b8c" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="600" letter-spacing="2.5">SOFTWARE  ·  LEARNING  ·  EXPERIMENTATION</text>
+  <!-- Volumetric aura behind the 3D core -->
+  <circle cx="1110" cy="270" r="205" fill="#7451fa" opacity=".15" filter="url(#blur28)">
+    <animate attributeName="r" values="190;215;190" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values=".10;.2;.10" dur="8s" repeatCount="indefinite"/>
+  </circle>
 
-  <g transform="translate(1090 216)">
-    <circle r="178" fill="none" stroke="#9c83ff" stroke-opacity=".13" stroke-width="1"/>
-    <circle r="143" fill="none" stroke="#a18aff" stroke-opacity=".24" stroke-width="1" stroke-dasharray="3 9"/>
-    <ellipse rx="186" ry="75" transform="rotate(-32)" fill="none" stroke="#9b83ff" stroke-opacity=".38" stroke-width="1.3"/>
-    <ellipse rx="186" ry="75" transform="rotate(42)" fill="none" stroke="#9b83ff" stroke-opacity=".2" stroke-width="1"/>
-    <circle r="105" fill="#7655f4" opacity=".11" filter="url(#shadow)"/>
-    <circle r="84" fill="#17132e" stroke="#a48aff" stroke-opacity=".48" stroke-width="1.4"/>
-    <circle r="68" fill="none" stroke="#bcaaff" stroke-opacity=".18"/>
-    <circle r="49" fill="url(#violet)" opacity=".96" filter="url(#softGlow)"/>
-    <path d="M-23 13V-22L0 15L23 -22V13" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="132" cy="-111" r="6" fill="#d9ceff" filter="url(#softGlow)"/>
-    <circle cx="-165" cy="26" r="4" fill="#9d80ff" filter="url(#softGlow)"/>
-    <circle cx="68" cy="165" r="4" fill="#b9a6ff"/>
-    <g transform="translate(174 -3)">
-      <rect x="0" y="0" width="112" height="34" rx="9" fill="#17152d" stroke="#8f76ef" stroke-opacity=".65"/>
-      <circle cx="15" cy="17" r="3" fill="#a78bff"/>
-      <text x="26" y="21" fill="#ddd5ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.2">CONNECTED</text>
+  <!-- Slow orbital system: several planes create a 3D illusion -->
+  <g fill="none" stroke-linecap="round">
+    <g transform="translate(1110 270)">
+      <ellipse rx="254" ry="91" transform="rotate(-24)" stroke="#9a80ff" stroke-opacity=".32" stroke-width="1.2"/>
+      <ellipse rx="283" ry="112" transform="rotate(22)" stroke="#b7a3ff" stroke-opacity=".17" stroke-width="1" stroke-dasharray="2 11"/>
+      <ellipse rx="222" ry="66" transform="rotate(68)" stroke="#9b82ff" stroke-opacity=".22" stroke-width="1"/>
+      <g transform="rotate(-24)">
+        <ellipse rx="254" ry="91" stroke="url(#ring)" stroke-width="3.2" stroke-dasharray="250 1350" stroke-dashoffset="0">
+          <animate attributeName="stroke-dashoffset" from="0" to="-1600" dur="18s" repeatCount="indefinite"/>
+        </ellipse>
+        <circle cx="210" cy="0" r="7" fill="#d9d0ff" stroke="#fff" stroke-width="1.2" filter="url(#glow)">
+          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite"/>
+        </circle>
+      </g>
+      <g transform="rotate(22)">
+        <ellipse rx="283" ry="112" stroke="url(#ring)" stroke-width="2.1" stroke-dasharray="120 1660" stroke-dashoffset="0">
+          <animate attributeName="stroke-dashoffset" from="0" to="1780" dur="27s" repeatCount="indefinite"/>
+        </ellipse>
+        <circle cx="-262" cy="0" r="5" fill="#9ddfff" stroke="none" filter="url(#glow)">
+          <animateTransform attributeName="transform" type="rotate" from="0" to="-360" dur="27s" repeatCount="indefinite"/>
+        </circle>
+      </g>
+      <g transform="rotate(68)">
+        <ellipse rx="222" ry="66" stroke="#b9a7ff" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="70 1400">
+          <animate attributeName="stroke-dashoffset" from="0" to="-1470" dur="22s" repeatCount="indefinite"/>
+        </ellipse>
+      </g>
     </g>
-    <g transform="translate(-221 -119)">
-      <rect x="0" y="0" width="92" height="30" rx="8" fill="#17152d" stroke="#8f76ef" stroke-opacity=".42"/>
-      <text x="46" y="19.5" text-anchor="middle" fill="#c5b8f5" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9" font-weight="700" letter-spacing="1.4">CREATE</text>
+  </g>
+
+  <!-- Main glass sphere -->
+  <g>
+    <circle cx="1110" cy="270" r="138" fill="#8a68ff" opacity=".22" filter="url(#blur10)"/>
+    <circle cx="1110" cy="270" r="113" fill="url(#core)" stroke="#d7caff" stroke-opacity=".85" stroke-width="1.4"/>
+    <circle cx="1110" cy="270" r="113" fill="url(#coreShade)"/>
+    <g clip-path="url(#sphereClip)" fill="none">
+      <ellipse cx="1110" cy="270" rx="107" ry="43" stroke="#eee8ff" stroke-opacity=".30" stroke-width="1"/>
+      <ellipse cx="1110" cy="270" rx="107" ry="74" stroke="#d7caff" stroke-opacity=".22" stroke-width="1"/>
+      <ellipse cx="1110" cy="270" rx="107" ry="95" stroke="#d7caff" stroke-opacity=".15" stroke-width="1"/>
+      <ellipse cx="1110" cy="270" rx="45" ry="112" stroke="#e5dcff" stroke-opacity=".22" stroke-width="1"/>
+      <ellipse cx="1110" cy="270" rx="78" ry="112" stroke="#e5dcff" stroke-opacity=".17" stroke-width="1"/>
+      <path d="M997 270H1223M1010 225C1060 250 1160 250 1210 225M1010 315C1060 290 1160 290 1210 315" stroke="#f4efff" stroke-opacity=".18"/>
+      <path d="M1034 188C1082 221 1138 221 1186 188" stroke="#fff" stroke-opacity=".45" stroke-width="2"/>
+      <path d="M1010 210C1045 192 1080 184 1110 184" stroke="#fff" stroke-opacity=".38" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <ellipse cx="1075" cy="222" rx="37" ry="18" transform="rotate(-34 1075 222)" fill="#fff" opacity=".24" filter="url(#blur10)"/>
+    <path d="M1045 212C1060 198 1081 191 1100 191" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="1110" cy="270" r="113" fill="none" stroke="url(#glass)" stroke-width="5"/>
+    <circle cx="1110" cy="270" r="125" fill="none" stroke="#c7b5ff" stroke-opacity=".22" stroke-width="1"/>
+    <circle cx="1110" cy="270" r="131" fill="none" stroke="#e7deff" stroke-opacity=".08" stroke-width="5"/>
+    <g transform="translate(1110 270)" filter="url(#glow)">
+      <path d="M-26 16V-25L0 17L26 -25V16" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="0" cy="0" r="42" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="1"/>
+    </g>
+    <circle cx="1110" cy="270" r="113" fill="none" stroke="#fff" stroke-opacity=".58" stroke-width="1">
+      <animate attributeName="stroke-opacity" values=".25;.8;.25" dur="5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Foreground orbit fragments and floating UI-like markers -->
+  <g fill="none">
+    <path d="M844 192C911 105 1029 74 1110 82" stroke="url(#ring)" stroke-width="2" stroke-linecap="round" opacity=".62"/>
+    <path d="M1195 463C1318 438 1406 355 1432 273" stroke="url(#ring)" stroke-width="2" stroke-linecap="round" opacity=".52"/>
+  </g>
+  <g filter="url(#glow)">
+    <circle cx="852" cy="186" r="4" fill="#c8baff"><animate attributeName="opacity" values=".35;1;.35" dur="3.2s" repeatCount="indefinite"/></circle>
+    <circle cx="1431" cy="273" r="4" fill="#a9eaff"><animate attributeName="opacity" values="1;.3;1" dur="4.6s" repeatCount="indefinite"/></circle>
+    <circle cx="1274" cy="452" r="3" fill="#bba5ff"><animate attributeName="opacity" values=".25;1;.25" dur="3.8s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <!-- Floating glass data labels -->
+  <g>
+    <g transform="translate(1344 169)">
+      <rect width="142" height="42" rx="12" fill="#17152e" fill-opacity=".84" stroke="#ae98ff" stroke-opacity=".55"/>
+      <circle cx="19" cy="21" r="4" fill="#b9a6ff" filter="url(#glow)"/>
+      <text x="34" y="25" fill="#e2dbff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.8">CONNECTED</text>
+    </g>
+    <g transform="translate(805 383)">
+      <rect width="112" height="36" rx="10" fill="#17152e" fill-opacity=".82" stroke="#8c76e8" stroke-opacity=".5"/>
+      <text x="56" y="23" text-anchor="middle" fill="#cfc4ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.6">CREATE</text>
     </g>
   </g>
 
-  <path d="M102 54H1338" stroke="#c3b4ff" stroke-opacity=".12"/>
-  <path d="M102 414H1338" stroke="#c3b4ff" stroke-opacity=".12"/>
-  <text x="1338" y="39" text-anchor="end" fill="#716b8c" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" letter-spacing="2">INDEPENDENT PROJECTS / 2026</text>
+  <!-- Edge highlights -->
+  <path d="M102 54H1498" stroke="#d7ccff" stroke-opacity=".14"/>
+  <path d="M102 506H1498" stroke="#d7ccff" stroke-opacity=".13"/>
+  <text x="1498" y="39" text-anchor="end" fill="#77708f" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" letter-spacing="2.4">INDEPENDENT PROJECTS / EST. 2026</text>
 </svg>
